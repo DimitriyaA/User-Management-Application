@@ -105,7 +105,7 @@ script.js – frontend logic to call REST API
 
 style.css – simple styling
 
-Open http://localhost:8080/index.html in a browser.
+Open http://localhost:8081/index.html in a browser.
 
 📂 Project Structure
 css
