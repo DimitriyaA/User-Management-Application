@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>User Management — Simple UI</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>Users</h1>
+        <div class="controls">
+            <input id="search" placeholder="Search by name, email or phone..." />
+            <button id="refresh">Refresh</button>
+            <button id="newUserBtn">New user</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="listSection">
+            <table id="usersTable">
+                <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Date of Birth</th>
+                    <th>Actions</th>
+                </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+            <div class="pagination">
+                <button id="prevPage">Previous</button>
+                <span id="pageInfo">Page 1</span>
+                <button id="nextPage">Next</button>
+            </div>
+        </section>
+
+        <section id="formSection" class="hidden">
+            <h2 id="formTitle">New user</h2>
+            <form id="userForm">
+                <input type="hidden" id="userId" />
+
+                <label for="firstName">First name</label>
+                <input id="firstName" name="firstName" required />
+
+                <label for="lastName">Last name</label>
+                <input id="lastName" name="lastName" required />
+
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required />
+
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" required pattern="^[+]?\d{7,15}$" />
+
+                <label for="dateOfBirth">Date of Birth</label>
+                <input id="dateOfBirth" name="dateOfBirth" type="date" required />
+
+                <div class="form-actions">
+                    <button type="submit" id="saveBtn">Save</button>
+                    <button type="button" id="cancelBtn">Cancel</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <small>Demo interface — works with /api/users on the same origin</small>
+    </footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
